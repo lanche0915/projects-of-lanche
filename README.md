@@ -6,14 +6,14 @@
   <a href="https://github.com/lanche0915/conversation-bookmarks"><img src="./assets/desktop.png" width="100%" alt="电脑屏幕上的高亮和七色书签"></a>
   <h4><code>01</code> 桌面软件<br>桌面对话标记</h4>
   <p>在 Windows 上为 ChatGPT 或 ZCode 的对话做标记、写想法，点击摘录就能跳回原文。</p>
-  <p><strong><a href="https://github.com/lanche0915/conversation-bookmarks/releases/download/v3.2.1/ChatGPT-Bookmarks-3.2.1-Setup-x64.exe">↓&nbsp;ChatGPT&nbsp;版</a>　<a href="https://github.com/lanche0915/conversation-bookmarks/releases/download/v3.2.1/ZCode-Bookmarks-3.2.1-Setup-x64.exe">↓&nbsp;ZCode&nbsp;版</a></strong></p>
+  <p><strong><a href="https://github.com/lanche0915/conversation-bookmarks/releases/latest/download/ChatGPT-Bookmarks-Setup-x64.exe">↓&nbsp;ChatGPT&nbsp;版</a>　<a href="https://github.com/lanche0915/conversation-bookmarks/releases/latest/download/ZCode-Bookmarks-Setup-x64.exe">↓&nbsp;ZCode&nbsp;版</a></strong></p>
   <p><sub><a href="https://github.com/lanche0915/conversation-bookmarks">项目源码</a> · <a href="https://github.com/lanche0915/conversation-bookmarks/releases/latest">发布说明</a></sub></p>
 </td>
 <td width="50%" valign="top">
   <a href="https://github.com/lanche0915/dsh-plugin-conversation-bookmarks"><img src="./assets/plug.png" width="100%" alt="对话气泡与紫色拼图"></a>
   <h4><code>02</code> 原生插件<br>DSH 对话标记</h4>
   <p>在 DeepSeek Harness 中给摘录添加批注和截图，一起导出为 Markdown 笔记。</p>
-  <p><strong><a href="https://github.com/lanche0915/dsh-plugin-conversation-bookmarks/releases/download/v1.0.1/dsh-plugin-conversation-bookmarks-1.0.1.zip">↓&nbsp;ZIP&nbsp;包</a>　<a href="https://github.com/lanche0915/dsh-plugin-conversation-bookmarks#install">安装</a></strong></p>
+  <p><strong><a href="https://github.com/lanche0915/dsh-plugin-conversation-bookmarks/releases/latest/download/dsh-plugin-conversation-bookmarks.zip">↓&nbsp;ZIP&nbsp;包</a>　<a href="https://github.com/lanche0915/dsh-plugin-conversation-bookmarks#install">安装</a></strong></p>
   <p><sub><a href="https://github.com/lanche0915/dsh-plugin-conversation-bookmarks">操作演示</a> · <a href="https://github.com/lanche0915/dsh-plugin-conversation-bookmarks/blob/main/GUIDE.md">使用手册</a></sub></p>
 </td>
 </tr>
@@ -42,7 +42,7 @@
 
 桌面软件适用于 Windows x64。先安装 ChatGPT 或 ZCode 客户端，再按应用名下载上方的 `.exe`。两个版本各自保存标记，如果两个客户端都用，可以分别安装。
 
-当前提供的 3.2.1 安装包未做数字签名。可在 [发布页](https://github.com/lanche0915/conversation-bookmarks/releases/tag/v3.2.1) 核对 SHA-256。首次使用前请保存工作并退出客户端，再从桌面快捷方式打开。看到书签悬浮球后，选中一段文字试试。
+上方的下载链接始终指向最新正式版。部分版本的安装包未做数字签名。安装前请查看[最新发布说明](https://github.com/lanche0915/conversation-bookmarks/releases/latest)，核对对应客户端的 SHA-256 校验值。首次使用前请保存工作并退出客户端，再从桌面快捷方式打开。看到书签悬浮球后，选中一段文字试试。
 
 [ChatGPT 使用说明](https://github.com/lanche0915/conversation-bookmarks/blob/main/ChatGPT对话标记跳转插件/使用说明.md) · [ZCode 使用说明](https://github.com/lanche0915/conversation-bookmarks/blob/main/ZCode对话标记跳转插件/使用说明.md) · [反馈问题](https://github.com/lanche0915/conversation-bookmarks/issues)
 
@@ -51,7 +51,7 @@
 <details>
 <summary><strong>02 · DSH 添加插件时，选哪个目录？</strong></summary>
 
-下载上方的插件 ZIP，解压到准备长期保留的位置。找到能直接看到 `package.json` 的那一层目录，把目录路径粘贴到 **插件 → 添加插件**，安装后启用。导出的 Markdown 文件可以直接在 Obsidian 中打开。
+下载上方的插件 ZIP，或从[最新发布页](https://github.com/lanche0915/dsh-plugin-conversation-bookmarks/releases/latest)选择以 `dsh-plugin-conversation-bookmarks` 开头的 ZIP。请将插件解压到准备长期保留的位置。找到能直接看到 `package.json` 的那一层目录，把目录路径粘贴到 **插件 → 添加插件**，安装后启用。导出的 Markdown 文件可以直接在 Obsidian 中打开。
 
 GitHub 自动生成的 `Source code` 压缩包没有安装所需的插件文件。
 
