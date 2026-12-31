@@ -4,17 +4,15 @@
 <tr>
 <td width="50%" valign="top">
   <a href="https://github.com/lanche0915/conversation-bookmarks"><img src="./assets/desktop.png" width="100%" alt="电脑屏幕上的高亮和七色书签"></a>
-  <h3>桌面对话标记</h3>
-  <p><code>Windows x64 软件</code></p>
-  <p>在 ChatGPT 或 ZCode 里选中一句话，标上颜色、写下想法。点一下摘录，就能跳回原对话。</p>
+  <h3><code>01</code> <sub>桌面软件</sub><br>桌面对话标记</h3>
+  <p>在 Windows 上为 ChatGPT 或 ZCode 的对话做标记、写想法，点击摘录就能跳回原文。</p>
   <p><strong><a href="https://github.com/lanche0915/conversation-bookmarks/releases/download/v3.2.1/ChatGPT-Bookmarks-3.2.1-Setup-x64.exe">↓&nbsp;ChatGPT&nbsp;版</a>　<a href="https://github.com/lanche0915/conversation-bookmarks/releases/download/v3.2.1/ZCode-Bookmarks-3.2.1-Setup-x64.exe">↓&nbsp;ZCode&nbsp;版</a></strong></p>
   <p><sub><a href="https://github.com/lanche0915/conversation-bookmarks">项目源码</a>　·　<a href="https://github.com/lanche0915/conversation-bookmarks/releases/latest">发布说明</a></sub></p>
 </td>
 <td width="50%" valign="top">
   <a href="https://github.com/lanche0915/dsh-plugin-conversation-bookmarks"><img src="./assets/plug.png" width="100%" alt="对话气泡与紫色拼图"></a>
-  <h3>DSH 对话标记</h3>
-  <p><code>原生插件</code></p>
-  <p>在 DeepSeek Harness 里给摘录加批注、附截图，再把它们一起导出为 Markdown 笔记。</p>
+  <h3><code>02</code> <sub>原生插件</sub><br>DSH 对话标记</h3>
+  <p>在 DeepSeek Harness 中给摘录添加批注和截图，一起导出为 Markdown 笔记。</p>
   <p><strong><a href="https://github.com/lanche0915/dsh-plugin-conversation-bookmarks/releases/download/v1.0.1/dsh-plugin-conversation-bookmarks-1.0.1.zip">↓&nbsp;插件&nbsp;ZIP</a>　<a href="https://github.com/lanche0915/dsh-plugin-conversation-bookmarks#install">安装</a></strong></p>
   <p><sub><a href="https://github.com/lanche0915/dsh-plugin-conversation-bookmarks">操作演示</a>　·　<a href="https://github.com/lanche0915/dsh-plugin-conversation-bookmarks/blob/main/GUIDE.md">使用手册</a></sub></p>
 </td>
@@ -22,29 +20,27 @@
 <tr>
 <td width="50%" valign="top">
   <a href="https://shenme-zhide-chi.pages.dev/"><img src="./assets/food.png" width="100%" alt="一碗热面和一枚硬币"></a>
-  <h3>什么值得吃？</h3>
-  <p><code>在线配餐</code></p>
+  <h3><code>03</code> <sub>在线配餐</sub><br>什么值得吃？</h3>
   <p>两个人，100 元，怎么点一桌菜？拍下菜单，按人数、预算和忌口搭配菜品。</p>
   <p><strong><a href="https://shenme-zhide-chi.pages.dev/">打开点菜工具&nbsp;↗︎</a></strong></p>
   <p><sub>照片仅在本机识别</sub></p>
 </td>
 <td width="50%" valign="top">
   <a href="https://lanche0915.github.io/xiangnong-awards/"><img src="./assets/award.png" width="100%" alt="学士帽与奖状"></a>
-  <h3>湘农奖学金</h3>
-  <p><code>资格自查</code></p>
-  <p>为湖南农业大学本硕博学生整理。按个人情况初筛，或按奖名逐条核对申请条件。</p>
+  <h3><code>04</code> <sub>资格自查</sub><br>湘农奖学金</h3>
+  <p>湖南农业大学本科生和研究生可以按个人情况初筛，也可以按奖名核对申请条件。</p>
   <p><strong><a href="https://lanche0915.github.io/xiangnong-awards/#q0">开始初筛</a>　<a href="https://lanche0915.github.io/xiangnong-awards/#list">查奖项</a></strong></p>
   <p><sub><a href="https://lanche0915.github.io/xiangnong-awards/#docs">政策原文</a>　·　非官网</sub></p>
 </td>
 </tr>
 </table>
 
-## 第一次使用
+## 使用指南
 
 <details>
-<summary><strong>ChatGPT 和 ZCode 怎么安装？</strong></summary>
+<summary><strong>01 · 如何安装桌面对话标记？</strong></summary>
 
-先安装对应的 Windows 客户端，再按应用名下载上方的 `.exe`。两个版本各自保存标记，如果两个客户端都用，可以分别安装。
+桌面软件适用于 Windows x64。先安装 ChatGPT 或 ZCode 客户端，再按应用名下载上方的 `.exe`。两个版本各自保存标记，如果两个客户端都用，可以分别安装。
 
 当前提供的 3.2.1 安装包未做数字签名。可在 [发布页](https://github.com/lanche0915/conversation-bookmarks/releases/tag/v3.2.1) 核对 SHA-256。首次使用前请保存工作并退出客户端，再从桌面快捷方式打开。看到书签悬浮球后，选中一段文字试试。
 
@@ -53,7 +49,7 @@
 </details>
 
 <details>
-<summary><strong>DSH 添加插件时，选哪个目录？</strong></summary>
+<summary><strong>02 · DSH 添加插件时，选哪个目录？</strong></summary>
 
 下载上方的插件 ZIP，解压到准备长期保留的位置。找到能直接看到 `package.json` 的那一层目录，把目录路径粘贴到 **插件 → 添加插件**，安装后启用。导出的 Markdown 文件可以直接在 Obsidian 中打开。
 
@@ -64,14 +60,14 @@ GitHub 自动生成的 `Source code` 压缩包没有安装所需的插件文件�
 </details>
 
 <details>
-<summary><strong>手边没有菜单，怎么试一遍配餐？</strong></summary>
+<summary><strong>03 · 手边没有菜单，怎么试一遍配餐？</strong></summary>
 
 打开[什么值得吃？](https://shenme-zhide-chi.pages.dev/)，点 **试试示例菜单**，填入 2 人、100 元，再点 **帮我配一桌**。试着从「用足预算」切换到「省钱优先」，看看菜品和总价怎么变。使用自己的菜单时，先核对识别出的菜名、规格和单价。
 
 </details>
 
 <details>
-<summary><strong>奖学金初筛结果怎么用？</strong></summary>
+<summary><strong>04 · 奖学金初筛结果怎么用？</strong></summary>
 
 [初筛](https://lanche0915.github.io/xiangnong-awards/#q0)只检查已收录的基本条件。[奖项目录](https://lanche0915.github.io/xiangnong-awards/#list)还包含往年项目和待核实的线索。打开感兴趣的条目查看依据，申报资格、名额和截止时间以学校及学院当期正式通知为准。
 
