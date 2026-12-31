@@ -7,14 +7,14 @@
   <h4>桌面对话标记<br><code>桌面软件</code></h4>
   <p>在 ChatGPT 或 ZCode 的 Windows 客户端里，选中一句话，标上颜色，写下想法。点击标记就能跳回原文。</p>
   <p><strong><a href="https://github.com/lanche0915/conversation-bookmarks/releases/latest/download/ChatGPT-Bookmarks-Setup-x64.exe">↓&nbsp;ChatGPT&nbsp;版</a>　<a href="https://github.com/lanche0915/conversation-bookmarks/releases/latest/download/ZCode-Bookmarks-Setup-x64.exe">↓&nbsp;ZCode&nbsp;版</a></strong></p>
-  <p><sub><a href="https://github.com/lanche0915/conversation-bookmarks">项目源码</a> · <a href="https://github.com/lanche0915/conversation-bookmarks/releases/latest">发布说明</a></sub></p>
+  <p><sub>Windows x64 · <a href="https://github.com/lanche0915/conversation-bookmarks/releases/latest">发布说明</a></sub><br><a href="https://github.com/lanche0915/conversation-bookmarks">GitHub 仓库</a></p>
 </td>
 <td width="50%" valign="top">
   <a href="https://github.com/lanche0915/dsh-plugin-conversation-bookmarks"><img src="./assets/plug.png" width="100%" alt="对话气泡与紫色拼图"></a>
   <h4>DSH 对话标记<br><code>原生插件</code></h4>
   <p>在 DeepSeek Harness 里标记对话中的重点，写下批注、附上截图，再导出为 Markdown 笔记。</p>
   <p><strong><a href="https://github.com/lanche0915/dsh-plugin-conversation-bookmarks/releases/latest/download/dsh-plugin-conversation-bookmarks.zip">↓&nbsp;ZIP&nbsp;包</a>　<a href="https://github.com/lanche0915/dsh-plugin-conversation-bookmarks#install">安装</a></strong></p>
-  <p><sub><a href="https://github.com/lanche0915/dsh-plugin-conversation-bookmarks">操作演示</a> · <a href="https://github.com/lanche0915/dsh-plugin-conversation-bookmarks/blob/main/GUIDE.md">使用手册</a></sub></p>
+  <p><sub><a href="https://github.com/lanche0915/dsh-plugin-conversation-bookmarks/blob/main/assets/demo.gif">操作演示</a> · <a href="https://github.com/lanche0915/dsh-plugin-conversation-bookmarks/blob/main/GUIDE.md">使用手册</a></sub><br><a href="https://github.com/lanche0915/dsh-plugin-conversation-bookmarks">GitHub 仓库</a></p>
 </td>
 </tr>
 <tr>
@@ -23,14 +23,14 @@
   <h4>什么值得吃？<br><code>在线配餐</code></h4>
   <p>两个人，100 元，怎么点一桌菜？拍下菜单，按人数、预算和忌口搭配菜品。</p>
   <p><strong><a href="https://shenme-zhide-chi.pages.dev/">打开点菜工具&nbsp;↗︎</a></strong></p>
-  <p><sub>照片仅在本机识别</sub></p>
+  <p><sub>照片仅在本机识别</sub><br><a href="https://github.com/lanche0915/shenme-zhide-chi">GitHub 私有仓库</a></p>
 </td>
 <td width="50%" valign="top">
   <a href="https://lanche0915.github.io/xiangnong-awards/"><img src="./assets/award.png" width="100%" alt="学士帽与奖状"></a>
   <h4>湘农奖学金<br><code>资格自查</code></h4>
   <p>湖南农业大学本科生和研究生可以按个人情况初筛，也可以按奖名核对申请条件。</p>
   <p><strong><a href="https://lanche0915.github.io/xiangnong-awards/#q0">去初筛</a>　<a href="https://lanche0915.github.io/xiangnong-awards/#list">查奖项</a></strong></p>
-  <p><sub><a href="https://lanche0915.github.io/xiangnong-awards/#docs">政策原文</a> · 非官网</sub></p>
+  <p><sub><a href="https://lanche0915.github.io/xiangnong-awards/#docs">政策原文</a> · 非官网</sub><br><a href="https://github.com/lanche0915/xiangnong-awards">GitHub 仓库</a></p>
 </td>
 </tr>
 </table>
