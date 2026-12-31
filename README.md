@@ -1,32 +1,80 @@
-# 兰彻的项目集
+<h1 align="center"><img src="./assets/hero.png" width="100%" alt="兰彻的项目集 · 桌面软件、原生插件与在线工具"></h1>
 
-我做了几个自己用得上的小工具。一个帮我在长对话里找回原文，一个帮我拿着菜单算预算，还有一个把分散的奖学金条件整理到了一起。
+<table>
+<tr>
+<td width="50%" valign="top">
+  <a href="https://github.com/lanche0915/conversation-bookmarks"><img src="./assets/desktop.png" width="100%" alt="电脑屏幕上的高亮和七色书签"></a>
+  <h3>桌面对话标记</h3>
+  <p><code>Windows x64 软件</code></p>
+  <p>在 ChatGPT 或 ZCode 里选中一句话，标上颜色、写下想法。点一下摘录，就能跳回原对话。</p>
+  <p><strong><a href="https://github.com/lanche0915/conversation-bookmarks/releases/download/v3.2.1/ChatGPT-Bookmarks-3.2.1-Setup-x64.exe">↓&nbsp;ChatGPT&nbsp;版</a>　<a href="https://github.com/lanche0915/conversation-bookmarks/releases/download/v3.2.1/ZCode-Bookmarks-3.2.1-Setup-x64.exe">↓&nbsp;ZCode&nbsp;版</a></strong></p>
+  <p><sub><a href="https://github.com/lanche0915/conversation-bookmarks">项目源码</a>　·　<a href="https://github.com/lanche0915/conversation-bookmarks/releases/latest">发布说明</a></sub></p>
+</td>
+<td width="50%" valign="top">
+  <a href="https://github.com/lanche0915/dsh-plugin-conversation-bookmarks"><img src="./assets/plug.png" width="100%" alt="对话气泡与紫色拼图"></a>
+  <h3>DSH 对话标记</h3>
+  <p><code>原生插件</code></p>
+  <p>在 DeepSeek Harness 里给摘录加批注、附截图，再把它们一起导出为 Markdown 笔记。</p>
+  <p><strong><a href="https://github.com/lanche0915/dsh-plugin-conversation-bookmarks/releases/download/v1.0.1/dsh-plugin-conversation-bookmarks-1.0.1.zip">↓&nbsp;插件&nbsp;ZIP</a>　<a href="https://github.com/lanche0915/dsh-plugin-conversation-bookmarks#install">安装</a></strong></p>
+  <p><sub><a href="https://github.com/lanche0915/dsh-plugin-conversation-bookmarks">操作演示</a>　·　<a href="https://github.com/lanche0915/dsh-plugin-conversation-bookmarks/blob/main/GUIDE.md">使用手册</a></sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <a href="https://shenme-zhide-chi.pages.dev/"><img src="./assets/food.png" width="100%" alt="一碗热面和一枚硬币"></a>
+  <h3>什么值得吃？</h3>
+  <p><code>在线配餐</code></p>
+  <p>两个人，100 元，怎么点一桌菜？拍下菜单，按人数、预算和忌口搭配菜品。</p>
+  <p><strong><a href="https://shenme-zhide-chi.pages.dev/">打开点菜工具&nbsp;↗︎</a></strong></p>
+  <p><sub>照片仅在本机识别</sub></p>
+</td>
+<td width="50%" valign="top">
+  <a href="https://lanche0915.github.io/xiangnong-awards/"><img src="./assets/award.png" width="100%" alt="学士帽与奖状"></a>
+  <h3>湘农奖学金</h3>
+  <p><code>资格自查</code></p>
+  <p>为湖南农业大学本硕博学生整理。按个人情况初筛，或按奖名逐条核对申请条件。</p>
+  <p><strong><a href="https://lanche0915.github.io/xiangnong-awards/#q0">开始初筛</a>　<a href="https://lanche0915.github.io/xiangnong-awards/#list">查奖项</a></strong></p>
+  <p><sub><a href="https://lanche0915.github.io/xiangnong-awards/#docs">政策原文</a>　·　非官网</sub></p>
+</td>
+</tr>
+</table>
 
-| 项目 | 从这里开始 |
-| --- | --- |
-| **02 · ChatGPT 对话标记跳转插件** | [下载 Windows 版](https://github.com/lanche0915/conversation-bookmarks/releases/latest) · [安装 DSH 插件](https://github.com/lanche0915/dsh-plugin-conversation-bookmarks#install) |
-| **03 · 什么值得吃？** | [打开菜单识别与配餐工具](https://shenme-zhide-chi.pages.dev/) |
-| **04 · 奖学金评选标准网站** | [开始初筛](https://lanche0915.github.io/xiangnong-awards/#q0) · [按奖项查找](https://lanche0915.github.io/xiangnong-awards/#list) |
+## 第一次使用
 
-## 02 · ChatGPT 对话标记跳转插件
+<details>
+<summary><strong>ChatGPT 和 ZCode 怎么安装？</strong></summary>
 
-一段对话聊了几十轮，真正想留住的可能只有一句话。选中它，加个颜色，写下当时的想法。下次点一下摘录，就能回到那句话所在的位置，接着读上下文。需要整理笔记时，可以把摘录和想法一起导出为 Markdown。
+先安装对应的 Windows 客户端，再按应用名下载上方的 `.exe`。两个版本各自保存标记，如果两个客户端都用，可以分别安装。
 
-- **ChatGPT 与 ZCode**　[项目主页与源码](https://github.com/lanche0915/conversation-bookmarks) · [ChatGPT 使用说明](https://github.com/lanche0915/conversation-bookmarks/blob/main/ChatGPT对话标记跳转插件/使用说明.md) · [ZCode 使用说明](https://github.com/lanche0915/conversation-bookmarks/blob/main/ZCode对话标记跳转插件/使用说明.md)
-- **DeepSeek Harness**　[插件介绍与操作演示](https://github.com/lanche0915/dsh-plugin-conversation-bookmarks) · [使用手册](https://github.com/lanche0915/dsh-plugin-conversation-bookmarks/blob/main/GUIDE.md)
+当前提供的 3.2.1 安装包未做数字签名。可在 [发布页](https://github.com/lanche0915/conversation-bookmarks/releases/tag/v3.2.1) 核对 SHA-256。首次使用前请保存工作并退出客户端，再从桌面快捷方式打开。看到书签悬浮球后，选中一段文字试试。
 
-## 03 · 什么值得吃？
+[ChatGPT 使用说明](https://github.com/lanche0915/conversation-bookmarks/blob/main/ChatGPT对话标记跳转插件/使用说明.md) · [ZCode 使用说明](https://github.com/lanche0915/conversation-bookmarks/blob/main/ZCode对话标记跳转插件/使用说明.md) · [反馈问题](https://github.com/lanche0915/conversation-bookmarks/issues)
 
-两个人，预算 100 元，第一次来这家店，怎么点一桌菜？拍下菜单或粘贴菜名和价格，核对识别结果后，填上人数、预算和忌口。可以尽量用足预算，也可以优先省钱，或留一部分预算尝鲜。
+</details>
 
-菜单照片在设备上识别。点菜记录可以保存在当前浏览器，分享单道菜的价格需要另外确认。
+<details>
+<summary><strong>DSH 添加插件时，选哪个目录？</strong></summary>
 
-[打开「什么值得吃？」](https://shenme-zhide-chi.pages.dev/)
+下载上方的插件 ZIP，解压到准备长期保留的位置。找到能直接看到 `package.json` 的那一层目录，把目录路径粘贴到 **插件 → 添加插件**，安装后启用。导出的 Markdown 文件可以直接在 Obsidian 中打开。
 
-## 04 · 湘农 · 我能评什么奖？
+GitHub 自动生成的 `Source code` 压缩包没有安装所需的插件文件。
 
-面向湖南农业大学学生的奖学金自查工具。不确定能申报什么，可以按自己的学段和情况逐步筛选。已有目标奖项，可以直接查条件、逐条核对，再回到政策原文确认。
+[查看安装界面](https://github.com/lanche0915/dsh-plugin-conversation-bookmarks#install) · [导出示例](https://github.com/lanche0915/dsh-plugin-conversation-bookmarks/blob/main/assets/sample.md) · [反馈问题](https://github.com/lanche0915/dsh-plugin-conversation-bookmarks/issues)
 
-[打开网站](https://lanche0915.github.io/xiangnong-awards/) · [查看政策原文](https://lanche0915.github.io/xiangnong-awards/#docs) · [项目源码](https://github.com/lanche0915/xiangnong-awards)
+</details>
 
-这是个人整理的非官方网站。初筛只覆盖已收录的条件，申报资格、名额和时间请以学校及学院当期通知为准。
+<details>
+<summary><strong>手边没有菜单，怎么试一遍配餐？</strong></summary>
+
+打开[什么值得吃？](https://shenme-zhide-chi.pages.dev/)，点 **试试示例菜单**，填入 2 人、100 元，再点 **帮我配一桌**。试着从「用足预算」切换到「省钱优先」，看看菜品和总价怎么变。使用自己的菜单时，先核对识别出的菜名、规格和单价。
+
+</details>
+
+<details>
+<summary><strong>奖学金初筛结果怎么用？</strong></summary>
+
+[初筛](https://lanche0915.github.io/xiangnong-awards/#q0)只检查已收录的基本条件。[奖项目录](https://lanche0915.github.io/xiangnong-awards/#list)还包含往年项目和待核实的线索。打开感兴趣的条目查看依据，申报资格、名额和截止时间以学校及学院当期正式通知为准。
+
+[湘农 · 我能评什么奖？](https://lanche0915.github.io/xiangnong-awards/) · [项目源码](https://github.com/lanche0915/xiangnong-awards)
+
+</details>
