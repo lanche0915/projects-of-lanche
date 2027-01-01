@@ -82,7 +82,7 @@
 <tr>
 <td width="50%" valign="top">
   <strong><a href="https://shenme-zhide-chi.pages.dev/">打开点菜工具 ↗</a></strong><br>
-  <sub><a href="https://github.com/lanche0915/shenme-zhide-chi">GitHub 私有仓库</a></sub>
+  <sub><a href="https://github.com/lanche0915/shenme-zhide-chi">GitHub 仓库</a> · <a href="https://github.com/lanche0915/shenme-zhide-chi#本地运行">本地运行</a></sub>
 </td>
 <td width="50%" valign="top">
   <strong><a href="https://lanche0915.github.io/xiangnong-awards/#q0">去初筛</a> <a href="https://lanche0915.github.io/xiangnong-awards/#list">按奖名查</a></strong><br>
@@ -134,6 +134,8 @@
 
 打开[什么值得吃？](https://shenme-zhide-chi.pages.dev/)，点 **试试示例菜单**，填入人数和整桌预算，再点 **帮我配一桌**。菜单照片只在本机识别，配餐前请核对菜名、规格和单价。是否分享菜价由你决定。
 
+想看看程序怎样在预算内搭配菜品？可以直接读[配餐算法](https://github.com/lanche0915/shenme-zhide-chi/blob/main/cf-publish/budget.js)，也可以按[本地运行指南](https://github.com/lanche0915/shenme-zhide-chi#本地运行)在自己的电脑上试用。
+
 </details>
 
 <details>
@@ -158,7 +160,7 @@
 | --- | --- |
 | [桌面对话标记](https://github.com/lanche0915/conversation-bookmarks/blob/main/LICENSE) · [幕历](https://github.com/lanche0915/mubu-calendar/blob/main/LICENSE) | 个人和企业内部免费。非商业改版须署名、链接原仓库并按相同条款公开对应源码。官方包仅分享链接。 |
 | [DSH 对话标记](https://github.com/lanche0915/dsh-plugin-conversation-bookmarks/blob/main/LICENSE) | 个人和企业内部可免费安装，分享请用官方下载链接。插件开发源码未公开。 |
-| [什么值得吃？](https://shenme-zhide-chi.pages.dev/) | 免费使用网站。源码私有，未授权复制建站或商业运营。 |
+| [什么值得吃？](https://github.com/lanche0915/shenme-zhide-chi/blob/main/LICENSE) | 允许免费搭建非商业网站。页脚须署名兰彻、链接原仓库和对应完整源码，并标明非官方身份。改版须说明改动并沿用相同许可。 |
 | [湘农奖学金自查](https://github.com/lanche0915/xiangnong-awards/blob/main/LICENSE) | 可按许可免费搭建非商业站点，保留出处并公开对应程序源码。学校文件另计。 |
 | [双环监控](https://github.com/lanche0915/TrafficMonitor-TwinRing/blob/twinring/LICENSE_CN) | 遵循上游反 996 许可证 1.0。 |
 
