@@ -44,6 +44,17 @@
   <p><sub>Windows x64 · 基于 <a href="https://github.com/zhongyang219/TrafficMonitor">TrafficMonitor</a> v1.86 Lite</sub><br><a href="https://github.com/lanche0915/TrafficMonitor-TwinRing">GitHub 仓库</a></p>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="middle">
+  <a href="https://github.com/lanche0915/mubu-calendar/blob/main/docs/demo.gif"><img src="https://raw.githubusercontent.com/lanche0915/mubu-calendar/main/docs/demo.gif" width="100%" alt="幕历操作演示，按月浏览幕布速记主题，点击定位原文，跨月搜索记录"></a>
+</td>
+<td width="50%" valign="top">
+  <h4>幕历<br><code>桌面软件</code></h4>
+  <p>记得写过一个想法，却忘了是哪天？幕历把幕布「今日速记」的一级主题排进月历。点一下主题，就能跳回幕布，高亮原文。</p>
+  <p><strong><a href="https://github.com/lanche0915/mubu-calendar/releases/latest/download/Mubu-Calendar-Windows-x64.zip">↓&nbsp;Windows&nbsp;便携版</a>　<a href="https://github.com/lanche0915/mubu-calendar/blob/main/docs/demo.mp4">操作演示</a></strong></p>
+  <p><sub>Windows x64 · <a href="https://github.com/lanche0915/mubu-calendar/releases/latest">发布说明</a> · <a href="https://github.com/lanche0915/mubu-calendar/blob/main/docs/guide.md">使用手册</a></sub><br><a href="https://github.com/lanche0915/mubu-calendar">GitHub 仓库</a></p>
+</td>
+</tr>
 </table>
 
 ## 使用指南
@@ -94,5 +105,16 @@ GitHub 自动生成的 `Source code` 压缩包没有安装所需的插件文件�
 启动后单击托盘图标打开面板。左环显示 CPU，右环显示内存。点击面板或在面板获得焦点时按 Esc 即可收起。
 
 [查看实测截图](https://github.com/lanche0915/TrafficMonitor-TwinRing/blob/twinring/docs/panel.png) · [原作与许可](https://github.com/lanche0915/TrafficMonitor-TwinRing#原作与许可)
+
+</details>
+
+<details>
+<summary><strong>没有安装幕布，能先试用幕历吗？</strong></summary>
+
+可以。完整解压 [Windows 便携版](https://github.com/lanche0915/mubu-calendar/releases/latest/download/Mubu-Calendar-Windows-x64.zip)，双击 `demo.cmd`。演示模式只用虚构笔记。试着搜索「白鹭」，就能找到「公园观鸟」主题，点进去看高亮定位的效果。
+
+日常使用时，登录幕布桌面客户端，再打开 `幕历.exe`。月历从本地备份读取记录，新速记可能要等下一次备份才会显示。跳转定位需要 Windows 中文文字识别支持。
+
+[使用与构建](https://github.com/lanche0915/mubu-calendar/blob/main/docs/guide.md) · [反馈问题](https://github.com/lanche0915/mubu-calendar/issues)
 
 </details>
