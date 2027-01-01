@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 366" width="1024" height="366" role="img">
+  <title>双环监控 · CPU 与内存占用率并排显示</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#def1ce"/>
+      <stop offset="1" stop-color="#98d6a9"/>
+    </linearGradient>
+    <clipPath id="edge"><rect width="1024" height="366" rx="36"/></clipPath>
+    <path id="shine" d="M0-24Q2-3 20 0Q2 3 0 24Q-2 3-20 0Q-2-3 0-24"/>
+  </defs>
+  <g clip-path="url(#edge)">
+    <path fill="url(#sky)" d="M0 0H1024V366H0Z"/>
+    <circle cx="512" cy="183" r="264" fill="#fff" opacity=".21"/>
+    <circle cx="512" cy="183" r="228" stroke="#fff" stroke-width="2.5" fill="none" opacity=".55"/>
+    <g fill="#429475">
+      <path opacity=".24" d="M0 299Q94 225 199 291T383 317L530 370H0ZM1024 299Q930 225 825 291T641 317L494 370H1024Z"/>
+      <path opacity=".21" d="M0 321Q92 268 222 319T530 372H0ZM1024 321Q932 268 802 319T494 372H1024Z"/>
+      <path d="M-18 106C122 26 215 285 325 162M1042 106C902 26 809 285 699 162" stroke="#429475" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="8 17"/>
+      <circle cx="153" cy="256" r="6.5"/>
+      <use href="#shine" transform="translate(231 236) scale(.72)"/>
+      <use href="#shine" transform="translate(853 82) scale(.7)"/>
+    </g>
+    <g fill="#fff9e9">
+      <use href="#shine" transform="translate(186 87)"/>
+      <use href="#shine" transform="translate(815 266) scale(.9)"/>
+      <use href="#shine" transform="translate(103 188) scale(.38)"/>
+      <circle cx="284" cy="104" r="6.5"/><circle cx="778" cy="107" r="6"/>
+    </g>
+    <ellipse cx="512" cy="323" rx="221" ry="17" fill="#429475" opacity=".23"/>
+    <g stroke="#192342" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+
+      <g transform="rotate(-4 512 180)">
+        <rect x="325" y="87" width="394" height="202" rx="46" fill="#58978c"/>
+        <rect x="313" y="73" width="394" height="202" rx="46" fill="#fff9e9"/>
+        <g fill="#28365b" stroke-width="6">
+          <circle cx="419" cy="174" r="76"/>
+          <circle cx="601" cy="174" r="76"/>
+        </g>
+        <g fill="none" stroke-width="15">
+          <circle cx="419" cy="174" r="56" stroke="#485a82"/>
+          <circle cx="601" cy="174" r="56" stroke="#485a82"/>
+          <path d="M419 118A56 56 0 1 1 386 219" stroke="#62dfb0"/>
+          <path d="M601 118A56 56 0 1 1 546 164" stroke="#ffcf52"/>
+        </g>
+        <g stroke="#fff9e9" stroke-width="5" fill="none">
+          <rect x="401" y="156" width="36" height="36" rx="6"/>
+          <path d="M410 149V156M428 149V156M410 192V199M428 192V199M394 165H401M394 183H401M437 165H444M437 183H444"/>
+          <rect x="573" y="159" width="56" height="29" rx="5"/>
+          <path d="M586 170V177M601 170V177M616 170V177M582 189V195M593 189V195M609 189V195M620 189V195"/>
+        </g>
+        <rect x="411" y="166" width="16" height="16" rx="3" fill="#62dfb0" stroke="none"/>
+      </g>
+      <path d="M644 215L737 245L701 259L725 295L701 311L677 273L654 304Z" fill="#fff9ea"/>
+      <path d="M295 118L269 108M307 87L288 62M334 67L326 40" fill="none"/>
+      <use href="#shine" transform="translate(735 101) scale(.92)" fill="#fff9ea" stroke="none"/>
+
+    </g>
+  </g>
+</svg>

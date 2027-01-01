@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 366" width="1024" height="366" role="img">
+  <title>幕历 · 在月历里搜索速记，点选主题回到原文</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#ffe0e5"/>
+      <stop offset="1" stop-color="#ffa4af"/>
+    </linearGradient>
+    <clipPath id="edge"><rect width="1024" height="366" rx="36"/></clipPath>
+    <path id="shine" d="M0-24Q2-3 20 0Q2 3 0 24Q-2 3-20 0Q-2-3 0-24"/>
+  </defs>
+  <g clip-path="url(#edge)">
+    <path fill="url(#sky)" d="M0 0H1024V366H0Z"/>
+    <circle cx="512" cy="183" r="264" fill="#fff" opacity=".21"/>
+    <circle cx="512" cy="183" r="228" stroke="#fff" stroke-width="2.5" fill="none" opacity=".55"/>
+    <g fill="#d9536c">
+      <path opacity=".24" d="M0 299Q94 225 199 291T383 317L530 370H0ZM1024 299Q930 225 825 291T641 317L494 370H1024Z"/>
+      <path opacity=".21" d="M0 321Q92 268 222 319T530 372H0ZM1024 321Q932 268 802 319T494 372H1024Z"/>
+      <path d="M-18 106C122 26 215 285 325 162M1042 106C902 26 809 285 699 162" stroke="#d9536c" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="8 17"/>
+      <circle cx="153" cy="256" r="6.5"/>
+      <use href="#shine" transform="translate(231 236) scale(.72)"/>
+      <use href="#shine" transform="translate(853 82) scale(.7)"/>
+    </g>
+    <g fill="#fff9e9">
+      <use href="#shine" transform="translate(186 87)"/>
+      <use href="#shine" transform="translate(815 266) scale(.9)"/>
+      <use href="#shine" transform="translate(103 188) scale(.38)"/>
+      <circle cx="284" cy="104" r="6.5"/><circle cx="778" cy="107" r="6"/>
+    </g>
+    <ellipse cx="512" cy="323" rx="221" ry="17" fill="#d9536c" opacity=".23"/>
+    <g stroke="#192342" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+
+      <g transform="rotate(-7 499 189)">
+        <rect x="345" y="69" width="310" height="233" rx="27" fill="#de6177"/>
+        <rect x="336" y="56" width="310" height="233" rx="27" fill="#fff9ea"/>
+        <path d="M336 119V83Q336 56 363 56H619Q646 56 646 83V119Z" fill="#ff7883"/>
+        <path d="M363 72H612" stroke="#ffbbae" stroke-width="5"/>
+        <rect x="389" y="31" width="23" height="57" rx="11.5" fill="#ffcf55"/>
+        <rect x="565" y="31" width="23" height="57" rx="11.5" fill="#ffcf55"/>
+        <path d="M365 151H617M365 193H617M365 235H617" stroke="#e2d7d2" stroke-width="16" stroke-dasharray="13 34"/>
+        <g stroke-width="4.5">
+          <rect x="395" y="138" width="88" height="25" rx="9" fill="#88d8c1"/>
+          <rect x="498" y="138" width="63" height="25" rx="9" fill="#ffce50"/>
+          <rect x="353" y="180" width="93" height="25" rx="9" fill="#ff9d87"/>
+          <rect x="400" y="222" width="121" height="25" rx="9" fill="#a9b7ff"/>
+        </g>
+      </g>
+      <path fill="#ffca4e" d="M643 238L722 292Q741 307 726 322Q714 334 701 321L627 260Z"/>
+      <path d="M675 270L712 298" stroke="#fff0b0" stroke-width="5"/>
+      <circle cx="605" cy="208" r="73" fill="#ffcc50"/>
+      <circle cx="605" cy="208" r="55" fill="#c6eaff" stroke-width="5"/>
+      <path d="M570 195Q577 177 597 172" stroke="#fff" stroke-width="8"/>
+      <path d="M581 211L600 228L632 191" stroke-width="10" fill="none"/>
+      <path d="M678 142L698 123M693 168L723 162" fill="none"/>
+      <use href="#shine" transform="translate(299 222) scale(.8)" fill="#fff9ea" stroke="none"/>
+
+    </g>
+  </g>
+</svg>

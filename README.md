@@ -1,58 +1,92 @@
-<h1 align="center"><img src="./assets/hero.png" width="100%" alt="兰彻的项目集 · 桌面软件、原生插件与在线工具"></h1>
+<p align="center"><img src="./assets/hero.png" width="100%" alt="兰彻的项目集 · 桌面软件、原生插件与在线工具"></p>
+
+<p align="center">
+  <a href="#对话标记"><strong>对话标记</strong></a> · <a href="#桌面工具"><strong>桌面工具</strong></a> · <a href="#在线工具"><strong>在线工具</strong></a> · <a href="#使用指南"><strong>使用指南</strong></a>
+</p>
+
+## 对话标记
 
 <table>
 <tr>
 <td width="50%" valign="top">
-  <a href="https://github.com/lanche0915/conversation-bookmarks"><img src="./assets/desktop.png" width="100%" alt="电脑屏幕上的高亮和七色书签"></a>
-  <h4>桌面对话标记<br><code>桌面软件</code></h4>
-  <p>在 ChatGPT 或 ZCode 的 Windows 客户端里，选中一句话，标上颜色，写下想法。点击标记就能跳回原文。</p>
-  <p><strong><a href="https://github.com/lanche0915/conversation-bookmarks/releases/latest/download/ChatGPT-Bookmarks-Setup-x64.exe">↓&nbsp;ChatGPT&nbsp;版</a>　<a href="https://github.com/lanche0915/conversation-bookmarks/releases/latest/download/ZCode-Bookmarks-Setup-x64.exe">↓&nbsp;ZCode&nbsp;版</a></strong></p>
-  <p><sub>Windows x64 · <a href="https://github.com/lanche0915/conversation-bookmarks/releases/latest">发布说明</a></sub><br><a href="https://github.com/lanche0915/conversation-bookmarks">GitHub 仓库</a></p>
+  <a href="https://github.com/lanche0915/conversation-bookmarks"><img src="./assets/desktop.png" width="100%" alt="对话中的七色高亮与书签"></a>
+  <h3>桌面对话标记</h3>
+  <p><code>Windows x64 助手</code></p>
+  <p>在 ChatGPT 或 ZCode 里选中一句话，标上颜色，写下想法。点一下标记，就能跳回原文。</p>
 </td>
 <td width="50%" valign="top">
-  <a href="https://github.com/lanche0915/dsh-plugin-conversation-bookmarks"><img src="./assets/plug.png" width="100%" alt="对话气泡与紫色拼图"></a>
-  <h4>DSH 对话标记<br><code>原生插件</code></h4>
-  <p>在 DeepSeek Harness 里标记对话中的重点，写下批注、附上截图，再导出为 Markdown 笔记。</p>
-  <p><strong><a href="https://github.com/lanche0915/dsh-plugin-conversation-bookmarks/releases/latest/download/dsh-plugin-conversation-bookmarks.zip">↓&nbsp;ZIP&nbsp;包</a>　<a href="https://github.com/lanche0915/dsh-plugin-conversation-bookmarks#install">安装</a></strong></p>
-  <p><sub><a href="https://github.com/lanche0915/dsh-plugin-conversation-bookmarks/blob/main/assets/demo.gif">操作演示</a> · <a href="https://github.com/lanche0915/dsh-plugin-conversation-bookmarks/blob/main/GUIDE.md">使用手册</a></sub><br><a href="https://github.com/lanche0915/dsh-plugin-conversation-bookmarks">GitHub 仓库</a></p>
+  <a href="https://github.com/lanche0915/dsh-plugin-conversation-bookmarks"><img src="./assets/plug.png" width="100%" alt="对话气泡与插件拼图"></a>
+  <h3>DSH 对话标记</h3>
+  <p><code>DeepSeek Harness</code></p>
+  <p>在对话里标出重点，给标记加批注、配截图。导出 Markdown 时，图文都在一份笔记里。</p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-  <a href="https://shenme-zhide-chi.pages.dev/"><img src="./assets/food.png" width="100%" alt="一碗热面和一枚硬币"></a>
-  <h4>什么值得吃？<br><code>在线配餐</code></h4>
-  <p>两个人，100 元，怎么点一桌菜？拍下菜单，按人数、预算和忌口搭配菜品。</p>
-  <p><strong><a href="https://shenme-zhide-chi.pages.dev/">打开点菜工具&nbsp;↗︎</a></strong></p>
-  <p><sub>照片仅在本机识别</sub><br><a href="https://github.com/lanche0915/shenme-zhide-chi">GitHub 私有仓库</a></p>
+  <strong><a href="https://github.com/lanche0915/conversation-bookmarks/releases/latest/download/ChatGPT-Bookmarks-Setup-x64.exe">↓&nbsp;ChatGPT</a> <a href="https://github.com/lanche0915/conversation-bookmarks/releases/latest/download/ZCode-Bookmarks-Setup-x64.exe">↓&nbsp;ZCode</a></strong><br>
+  <sub><a href="https://github.com/lanche0915/conversation-bookmarks">GitHub 仓库</a> · <a href="https://github.com/lanche0915/conversation-bookmarks/releases/latest">发布说明</a></sub>
 </td>
 <td width="50%" valign="top">
-  <a href="https://lanche0915.github.io/xiangnong-awards/"><img src="./assets/award.png" width="100%" alt="学士帽与奖状"></a>
-  <h4>湘农奖学金<br><code>资格自查</code></h4>
-  <p>湖南农业大学本科生和研究生可以按个人情况初筛，也可以按奖名核对申请条件。</p>
-  <p><strong><a href="https://lanche0915.github.io/xiangnong-awards/#q0">去初筛</a>　<a href="https://lanche0915.github.io/xiangnong-awards/#list">查奖项</a></strong></p>
-  <p><sub><a href="https://lanche0915.github.io/xiangnong-awards/#docs">政策原文</a> · 非官网</sub><br><a href="https://github.com/lanche0915/xiangnong-awards">GitHub 仓库</a></p>
+  <strong><a href="https://github.com/lanche0915/dsh-plugin-conversation-bookmarks/releases/latest/download/dsh-plugin-conversation-bookmarks.zip">↓&nbsp;插件 ZIP</a> <a href="https://github.com/lanche0915/dsh-plugin-conversation-bookmarks#install">安装</a></strong><br>
+  <sub><a href="https://github.com/lanche0915/dsh-plugin-conversation-bookmarks">GitHub 仓库</a> · <a href="https://github.com/lanche0915/dsh-plugin-conversation-bookmarks/blob/main/assets/demo.gif">操作演示</a></sub>
+</td>
+</tr>
+</table>
+
+## 桌面工具
+
+<table>
+<tr>
+<td width="50%" valign="top">
+  <a href="https://github.com/lanche0915/mubu-calendar"><img src="./assets/calendar.svg" width="100%" alt="在月历中查找幕布速记"></a>
+  <h3>幕历</h3>
+  <p><code>Windows x64</code></p>
+  <p>忘了哪天写过那句话？在月历中浏览幕布「今日速记」，跨月搜索关键词，点主题跳回原文。</p>
+</td>
+<td width="50%" valign="top">
+  <a href="https://github.com/lanche0915/TrafficMonitor-TwinRing"><img src="./assets/twinring.svg" width="100%" alt="双环面板并排显示 CPU 和内存占用率"></a>
+  <h3>双环监控</h3>
+  <p><code>需自行编译</code></p>
+  <p>单击 Windows 托盘图标，左环看 CPU，右环看内存。拖到顺手的位置，轻点收起，下次打开仍在原位。</p>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="middle">
-  <a href="https://github.com/lanche0915/TrafficMonitor-TwinRing/blob/twinring/docs/demo.gif"><img src="https://raw.githubusercontent.com/lanche0915/TrafficMonitor-TwinRing/twinring/docs/demo.gif" width="100%" alt="双环监控操作示意，点击托盘展开面板，拖动后收起，再打开时位置不变"></a>
+<td width="50%" valign="top">
+  <strong><a href="https://github.com/lanche0915/mubu-calendar/releases/latest/download/Mubu-Calendar-Windows-x64.zip">↓&nbsp;便携版</a> <a href="https://github.com/lanche0915/mubu-calendar/blob/main/docs/demo.mp4">演示</a></strong><br>
+  <sub><a href="https://github.com/lanche0915/mubu-calendar">GitHub 仓库</a> · <a href="https://github.com/lanche0915/mubu-calendar/blob/main/docs/guide.md">使用手册</a></sub>
 </td>
 <td width="50%" valign="top">
-  <h4>双环监控 · CPU &amp; RAM<br><code>开源项目二次开发</code></h4>
-  <p>单击 Windows 托盘图标，用两个圆环查看 CPU 和内存占用。看完轻点收起，拖到顺手的位置，下次打开还在那里。</p>
-  <p><strong><a href="https://github.com/lanche0915/TrafficMonitor-TwinRing/blob/twinring/docs/demo.gif">操作演示</a>　<a href="https://github.com/lanche0915/TrafficMonitor-TwinRing#本地构建">本地构建</a></strong></p>
-  <p><sub>Windows x64 · 基于 <a href="https://github.com/zhongyang219/TrafficMonitor">TrafficMonitor</a> v1.86 Lite</sub><br><a href="https://github.com/lanche0915/TrafficMonitor-TwinRing">GitHub 仓库</a></p>
+  <strong><a href="https://github.com/lanche0915/TrafficMonitor-TwinRing/blob/twinring/docs/demo.gif">看演示</a> <a href="https://github.com/lanche0915/TrafficMonitor-TwinRing#本地构建">构建指南</a></strong><br>
+  <sub><a href="https://github.com/lanche0915/TrafficMonitor-TwinRing">GitHub 仓库</a> · <a href="https://github.com/lanche0915/TrafficMonitor-TwinRing/blob/twinring/docs/panel.png">实测截图</a></sub>
+</td>
+</tr>
+</table>
+
+## 在线工具
+
+<table>
+<tr>
+<td width="50%" valign="top">
+  <a href="https://shenme-zhide-chi.pages.dev/"><img src="./assets/food.png" width="100%" alt="按整桌预算搭配菜品"></a>
+  <h3>什么值得吃？</h3>
+  <p><code>本机识别菜单</code></p>
+  <p>两个人，100 元，怎么点一桌菜？拍下菜单，选好忌口，再比较「用足预算」和「省钱优先」的搭配。</p>
+</td>
+<td width="50%" valign="top">
+  <a href="https://lanche0915.github.io/xiangnong-awards/"><img src="./assets/award.png" width="100%" alt="学士帽与奖学金证书"></a>
+  <h3>湘农奖学金</h3>
+  <p><code>非官方自查</code></p>
+  <p>湖南农业大学本科生和研究生可按个人情况初筛，也可查奖项条件，逐条勾选、核对政策原文。</p>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="middle">
-  <a href="https://github.com/lanche0915/mubu-calendar/blob/main/docs/demo.gif"><img src="https://raw.githubusercontent.com/lanche0915/mubu-calendar/main/docs/demo.gif" width="100%" alt="幕历操作演示，按月浏览幕布速记主题，点击定位原文，跨月搜索记录"></a>
+<td width="50%" valign="top">
+  <strong><a href="https://shenme-zhide-chi.pages.dev/">打开点菜工具 ↗</a></strong><br>
+  <sub><a href="https://github.com/lanche0915/shenme-zhide-chi">GitHub 私有仓库</a></sub>
 </td>
 <td width="50%" valign="top">
-  <h4>幕历<br><code>桌面软件</code></h4>
-  <p>记得写过一个想法，却忘了是哪天？幕历把幕布「今日速记」的一级主题排进月历。点一下主题，就能跳回幕布，高亮原文。</p>
-  <p><strong><a href="https://github.com/lanche0915/mubu-calendar/releases/latest/download/Mubu-Calendar-Windows-x64.zip">↓&nbsp;Windows&nbsp;便携版</a>　<a href="https://github.com/lanche0915/mubu-calendar/blob/main/docs/demo.mp4">操作演示</a></strong></p>
-  <p><sub>Windows x64 · <a href="https://github.com/lanche0915/mubu-calendar/releases/latest">发布说明</a> · <a href="https://github.com/lanche0915/mubu-calendar/blob/main/docs/guide.md">使用手册</a></sub><br><a href="https://github.com/lanche0915/mubu-calendar">GitHub 仓库</a></p>
+  <strong><a href="https://lanche0915.github.io/xiangnong-awards/#q0">去初筛</a> <a href="https://lanche0915.github.io/xiangnong-awards/#list">按奖名查</a></strong><br>
+  <sub><a href="https://github.com/lanche0915/xiangnong-awards">GitHub 仓库</a> · <a href="https://lanche0915.github.io/xiangnong-awards/#docs">政策原文</a></sub>
 </td>
 </tr>
 </table>
@@ -60,61 +94,55 @@
 ## 使用指南
 
 <details>
-<summary><strong>如何安装桌面对话标记？</strong></summary>
+<summary><strong>怎么安装桌面助手？下载包包含哪些更新？</strong></summary>
 
-桌面软件适用于 Windows x64。先安装 ChatGPT 或 ZCode 客户端，再按应用名下载上方的 `.exe`。两个版本各自保存标记，如果两个客户端都用，可以分别安装。
+上面的两个下载按钮分别提供 ChatGPT 和 ZCode 的标记助手。先安装对应的 Windows 客户端。保存工作、退出客户端后运行安装包，再从桌面快捷方式打开应用。看到书签悬浮球后，选一句话试试。两个客户端可以分别安装，标记各自保存。
 
-上方的下载链接始终指向最新正式版。部分版本的安装包未做数字签名。安装前请查看[最新发布说明](https://github.com/lanche0915/conversation-bookmarks/releases/latest)，核对对应客户端的 SHA-256 校验值。首次使用前请保存工作并退出客户端，再从桌面快捷方式打开。看到书签悬浮球后，选中一段文字试试。
+下载按钮指向[最新正式版](https://github.com/lanche0915/conversation-bookmarks/releases/latest)。ChatGPT 的[源码更新说明](https://github.com/lanche0915/conversation-bookmarks/tree/main/ChatGPT对话标记跳转插件)还记录了旧对话延迟加载、自动展开「用时」详情等定位修复。安装包包含哪些改动，请以发布说明为准。
 
 [ChatGPT 使用说明](https://github.com/lanche0915/conversation-bookmarks/blob/main/ChatGPT对话标记跳转插件/使用说明.md) · [ZCode 使用说明](https://github.com/lanche0915/conversation-bookmarks/blob/main/ZCode对话标记跳转插件/使用说明.md) · [反馈问题](https://github.com/lanche0915/conversation-bookmarks/issues)
 
 </details>
 
 <details>
-<summary><strong>在 DSH 中安装插件时，应该选哪个文件夹？</strong></summary>
+<summary><strong>安装 DSH 插件时，应该选哪个文件夹？</strong></summary>
 
-下载上方的插件 ZIP，或从[最新发布页](https://github.com/lanche0915/dsh-plugin-conversation-bookmarks/releases/latest)选择以 `dsh-plugin-conversation-bookmarks` 开头的 ZIP。请将插件解压到准备长期保留的位置。找到能直接看到 `package.json` 的那一层目录，把目录路径粘贴到 **插件 → 添加插件**，安装后启用。导出的 Markdown 文件可以直接在 Obsidian 中打开。
+这是 DeepSeek Harness 的原生插件。下载插件 ZIP，解压到准备长期保留的位置。找到直接包含 `package.json` 的文件夹，把路径粘贴到 **插件 → 添加插件**，安装后启用。GitHub 自动生成的 `Source code` 压缩包不含安装所需的插件文件。
 
-GitHub 自动生成的 `Source code` 压缩包没有安装所需的插件文件。
-
-[查看安装界面](https://github.com/lanche0915/dsh-plugin-conversation-bookmarks#install) · [导出示例](https://github.com/lanche0915/dsh-plugin-conversation-bookmarks/blob/main/assets/sample.md) · [反馈问题](https://github.com/lanche0915/dsh-plugin-conversation-bookmarks/issues)
+[使用手册](https://github.com/lanche0915/dsh-plugin-conversation-bookmarks/blob/main/GUIDE.md) · [安装界面](https://github.com/lanche0915/dsh-plugin-conversation-bookmarks#install) · [导出笔记示例](https://github.com/lanche0915/dsh-plugin-conversation-bookmarks/blob/main/assets/sample.md) · [最新发布说明](https://github.com/lanche0915/dsh-plugin-conversation-bookmarks/releases/latest)
 
 </details>
 
 <details>
-<summary><strong>手边没有菜单，怎么试一遍配餐？</strong></summary>
+<summary><strong>没装幕布，能先试用幕历吗？</strong></summary>
 
-打开[什么值得吃？](https://shenme-zhide-chi.pages.dev/)，点 **试试示例菜单**，填入 2 人、100 元，再点 **帮我配一桌**。试着从「用足预算」切换到「省钱优先」，看看菜品和总价怎么变。使用自己的菜单时，先核对识别出的菜名、规格和单价。
+可以。完整解压便携包，双击 `demo.cmd`，按 **Ctrl + K** 搜「白鹭」，就能在虚构笔记中找到「公园观鸟」。[31 秒视频](https://github.com/lanche0915/mubu-calendar/blob/main/docs/demo.mp4) · [演示动图](https://github.com/lanche0915/mubu-calendar/blob/main/docs/demo.gif) · [最新发布说明](https://github.com/lanche0915/mubu-calendar/releases/latest)
 
-</details>
-
-<details>
-<summary><strong>奖学金初筛结果怎么用？</strong></summary>
-
-[初筛](https://lanche0915.github.io/xiangnong-awards/#q0)只检查已收录的基本条件。[奖项目录](https://lanche0915.github.io/xiangnong-awards/#list)还包含往年项目和待核实的线索。打开感兴趣的条目查看依据，申报资格、名额和截止时间以学校及学院当期正式通知为准。
-
-[湘农 · 我能评什么奖？](https://lanche0915.github.io/xiangnong-awards/) · [项目源码](https://github.com/lanche0915/xiangnong-awards)
+日常使用时，登录幕布 Windows 客户端，再打开 `幕历.exe`。月历读取本地备份，新记录可能稍后才出现。跳转需要 Windows 简体中文文字识别支持。
 
 </details>
 
 <details>
-<summary><strong>双环监控可以直接装到原版 TrafficMonitor 里吗？</strong></summary>
+<summary><strong>双环监控只换皮肤就能用吗？</strong></summary>
 
-双环绘制和托盘交互都用到了改动后的程序。单独复制皮肤文件无法启用这些功能。目前提供 Windows x64 源码和构建脚本，按[构建说明](https://github.com/lanche0915/TrafficMonitor-TwinRing#本地构建)编译，退出已运行的 TrafficMonitor，再启动便携目录里的程序。
-
-启动后单击托盘图标打开面板。左环显示 CPU，右环显示内存。点击面板或在面板获得焦点时按 Esc 即可收起。
-
-[查看实测截图](https://github.com/lanche0915/TrafficMonitor-TwinRing/blob/twinring/docs/panel.png) · [原作与许可](https://github.com/lanche0915/TrafficMonitor-TwinRing#原作与许可)
+双环绘制和托盘交互依赖改动后的程序，单独复制皮肤无法启用。这个非官方分支基于 [TrafficMonitor v1.86](https://github.com/zhongyang219/TrafficMonitor/tree/V1.86) 的 Lite 版。按[构建说明](https://github.com/lanche0915/TrafficMonitor-TwinRing#本地构建)编译后，先退出原程序，再启动便携目录里的 `TrafficMonitor.exe`。[原作与许可](https://github.com/lanche0915/TrafficMonitor-TwinRing#原作与许可)
 
 </details>
 
 <details>
-<summary><strong>没有安装幕布，能先试用幕历吗？</strong></summary>
+<summary><strong>没有菜单照片，怎么试一次配餐？</strong></summary>
 
-可以。完整解压 [Windows 便携版](https://github.com/lanche0915/mubu-calendar/releases/latest/download/Mubu-Calendar-Windows-x64.zip)，双击 `demo.cmd`。演示模式只用虚构笔记。试着搜索「白鹭」，就能找到「公园观鸟」主题，点进去看高亮定位的效果。
-
-日常使用时，登录幕布桌面客户端，再打开 `幕历.exe`。月历从本地备份读取记录，新速记可能要等下一次备份才会显示。跳转定位需要 Windows 中文文字识别支持。
-
-[使用与构建](https://github.com/lanche0915/mubu-calendar/blob/main/docs/guide.md) · [反馈问题](https://github.com/lanche0915/mubu-calendar/issues)
+打开[什么值得吃？](https://shenme-zhide-chi.pages.dev/)，点 **试试示例菜单**，填入人数和整桌预算，再点 **帮我配一桌**。菜单照片只在本机识别，配餐前请核对菜名、规格和单价。是否分享菜价由你决定。
 
 </details>
+
+<details>
+<summary><strong>奖学金目录里的项目都能申请吗？</strong></summary>
+
+[奖项目录](https://lanche0915.github.io/xiangnong-awards/#list)也收录往年项目和有待核实的线索。初筛仅覆盖已收录的条件。申报资格、名额和截止时间以学校及学院当期正式通知为准。
+
+</details>
+
+---
+
+桌面助手安装包和幕历便携包未签名，下载后请对照各自发布页核验 SHA-256。分享导出的笔记前，请检查原文、截图和本机文件路径。
