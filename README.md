@@ -146,3 +146,22 @@
 ---
 
 桌面助手安装包和幕历便携包未签名，下载后请对照各自发布页核验 SHA-256。分享导出的笔记前，请检查原文、截图和本机文件路径。
+
+## 许可与转载
+
+本页原创文字、封面和卡片插画采用 [CC BY-NC 4.0](./LICENSE.md)。欢迎非商业分享或改编，记得注明[兰彻](https://github.com/lanche0915)、来源、[许可链接](https://creativecommons.org/licenses/by-nc/4.0/)及改动。项目标识、第三方界面和软件本身另有规定。
+
+<details>
+<summary><strong>各项目能否修改、转载或商用？</strong></summary>
+
+| 项目 | 适用规则 |
+| --- | --- |
+| [桌面对话标记](https://github.com/lanche0915/conversation-bookmarks/blob/main/LICENSE) · [幕历](https://github.com/lanche0915/mubu-calendar/blob/main/LICENSE) | 个人和企业内部免费。非商业改版须署名、链接原仓库并按相同条款公开对应源码。官方包仅分享链接。 |
+| [DSH 对话标记](https://github.com/lanche0915/dsh-plugin-conversation-bookmarks/blob/main/LICENSE) | 个人和企业内部可免费安装，分享请用官方下载链接。插件开发源码未公开。 |
+| [什么值得吃？](https://shenme-zhide-chi.pages.dev/) | 免费使用网站。源码私有，未授权复制建站或商业运营。 |
+| [湘农奖学金自查](https://github.com/lanche0915/xiangnong-awards/blob/main/LICENSE) | 可按许可免费搭建非商业站点，保留出处并公开对应程序源码。学校文件另计。 |
+| [双环监控](https://github.com/lanche0915/TrafficMonitor-TwinRing/blob/twinring/LICENSE_CN) | 遵循上游反 996 许可证 1.0。 |
+
+自有软件的商业集成、收费服务和经营性托管须事先获得书面授权。双环监控及独立第三方组件以各自许可证为准。
+
+</details>
