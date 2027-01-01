@@ -33,6 +33,17 @@
   <p><sub><a href="https://lanche0915.github.io/xiangnong-awards/#docs">政策原文</a> · 非官网</sub><br><a href="https://github.com/lanche0915/xiangnong-awards">GitHub 仓库</a></p>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="middle">
+  <a href="https://github.com/lanche0915/TrafficMonitor-TwinRing/blob/twinring/docs/demo.gif"><img src="https://raw.githubusercontent.com/lanche0915/TrafficMonitor-TwinRing/twinring/docs/demo.gif" width="100%" alt="双环监控操作示意，点击托盘展开面板，拖动后收起，再打开时位置不变"></a>
+</td>
+<td width="50%" valign="top">
+  <h4>双环监控 · CPU &amp; RAM<br><code>开源项目二次开发</code></h4>
+  <p>单击 Windows 托盘图标，用两个圆环查看 CPU 和内存占用。看完轻点收起，拖到顺手的位置，下次打开还在那里。</p>
+  <p><strong><a href="https://github.com/lanche0915/TrafficMonitor-TwinRing/blob/twinring/docs/demo.gif">操作演示</a>　<a href="https://github.com/lanche0915/TrafficMonitor-TwinRing#本地构建">本地构建</a></strong></p>
+  <p><sub>Windows x64 · 基于 <a href="https://github.com/zhongyang219/TrafficMonitor">TrafficMonitor</a> v1.86 Lite</sub><br><a href="https://github.com/lanche0915/TrafficMonitor-TwinRing">GitHub 仓库</a></p>
+</td>
+</tr>
 </table>
 
 ## 使用指南
@@ -72,5 +83,16 @@ GitHub 自动生成的 `Source code` 压缩包没有安装所需的插件文件�
 [初筛](https://lanche0915.github.io/xiangnong-awards/#q0)只检查已收录的基本条件。[奖项目录](https://lanche0915.github.io/xiangnong-awards/#list)还包含往年项目和待核实的线索。打开感兴趣的条目查看依据，申报资格、名额和截止时间以学校及学院当期正式通知为准。
 
 [湘农 · 我能评什么奖？](https://lanche0915.github.io/xiangnong-awards/) · [项目源码](https://github.com/lanche0915/xiangnong-awards)
+
+</details>
+
+<details>
+<summary><strong>双环监控可以直接装到原版 TrafficMonitor 里吗？</strong></summary>
+
+双环绘制和托盘交互都用到了改动后的程序。单独复制皮肤文件无法启用这些功能。目前提供 Windows x64 源码和构建脚本，按[构建说明](https://github.com/lanche0915/TrafficMonitor-TwinRing#本地构建)编译，退出已运行的 TrafficMonitor，再启动便携目录里的程序。
+
+启动后单击托盘图标打开面板。左环显示 CPU，右环显示内存。点击面板或在面板获得焦点时按 Esc 即可收起。
+
+[查看实测截图](https://github.com/lanche0915/TrafficMonitor-TwinRing/blob/twinring/docs/panel.png) · [原作与许可](https://github.com/lanche0915/TrafficMonitor-TwinRing#原作与许可)
 
 </details>
